@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 7 - Sesión 1: Squash, Tint y Hitstop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Capas 1 y 2: Squash, Tint y Hitstop</h1>
+        <p class="subtitle">Sesión 1 · Prueba la embestida y el impacto con Hitstop</p>
+
+        <div class="status-bar">
+            <span id="stateBadge" class="badge">Listo</span>
+            <span id="hpLabel" class="metric-badge">HP 100 / 100</span>
+        </div>
+
+        <canvas id="gameCanvas" width="600" height="400"></canvas>
+
+        <div id="battleLog" class="battle-log">
+            Haz clic en los botones para probar la embestida o el daño con <strong>Hitstop</strong>.
+        </div>
+
+        <div class="controls">
+            <button id="attackBtn" class="btn-primary">Probar Embestida</button>
+            <button id="damageBtn" class="btn-danger">Recibir Daño (Hitstop + Shake)</button>
+            <button id="resetBtn" class="btn-reset" style="display: none;">Reiniciar Demo</button>
+        </div>
+    </div>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 7 - Sesión 2: Cámara, Audio Procedural y Control de Turnos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Capas 3 y 4: Cámara, Audio y Turnos</h1>
+        <p class="subtitle">Sesión 2 Combate por turnos contra un enemigo tipo <strong>Agua</strong></p>
+
+        <div class="status-bar">
+            <span id="fsmState" class="badge">Estado FSM: PLAYER_SELECT</span>
+            <label class="toggle-label">
+                <input type="checkbox" id="toggleLayer3" checked>
+                Capa 3 (Shake + Flash)
+            </label>
+            <button id="muteBtn" class="btn-small">Audio: ON</button>
+        </div>
+
+        <canvas id="gameCanvas" width="600" height="400"></canvas>
+
+        <div id="battleLog" class="battle-log">Tu turno: selecciona un ataque para comprobar la ventaja elemental.</div>
+
+        <div class="controls">
+            <button id="electricBtn" class="move-btn btn-electric">Chispa Eléctrica (Súper Eficaz)</button>
+            <button id="fireBtn" class="move-btn btn-fire">Lanzallamas (Poco Eficaz)</button>
+            <button id="normalBtn" class="move-btn btn-normal">Placaje (Neutral)</button>
+            <button id="resetBtn" class="btn-reset" style="display: none;">Reiniciar Combate</button>
+        </div>
+    </div>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

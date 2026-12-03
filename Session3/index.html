@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 7 - Sesión 3: Microfísica de Partículas y Pulido de HUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Integración Completa: Capas 1 a 5</h1>
+        <p class="subtitle">Sesión 3 · Partículas, números flotantes y HUD con lerp</p>
+
+        <div class="status-bar">
+            <span id="fsmState" class="badge">FSM: PLAYER_SELECT</span>
+            <span id="cycleMetric" class="metric-badge">Cadencia turno: —</span>
+            <button id="toggleAllBtn" class="btn-small">Apagar Todo (Modo Crudo)</button>
+        </div>
+
+        <canvas id="gameCanvas" width="600" height="400"></canvas>
+
+        <div id="battleLog" class="battle-log">Tu turno: selecciona un ataque para evaluar las 5 capas de Game Feel.</div>
+
+        <div class="controls">
+            <button id="electricBtn" class="move-btn btn-electric">Chispa Eléctrica (Súper Eficaz)</button>
+            <button id="fireBtn" class="move-btn btn-fire">Lanzallamas (Poco Eficaz)</button>
+            <button id="normalBtn" class="move-btn btn-normal">Placaje (Neutral)</button>
+            <button id="resetBtn" class="btn-reset" style="display: none;">Reiniciar Combate</button>
+        </div>
+
+        <div class="qa-panel">
+            <div class="qa-title">Control de capas (QA)</div>
+            <div class="qa-grid">
+                <label class="toggle-item">
+                    <input type="checkbox" id="toggleLayer1" checked>
+                    <span><strong>Capa 1:</strong> Squash &amp; Tint</span>
+                </label>
+                <label class="toggle-item">
+                    <input type="checkbox" id="toggleLayer2" checked>
+                    <span><strong>Capa 2:</strong> Hitstop (65ms)</span>
+                </label>
+                <label class="toggle-item">
+                    <input type="checkbox" id="toggleLayer3" checked>
+                    <span><strong>Capa 3:</strong> Shake &amp; Flash</span>
+                </label>
+                <label class="toggle-item">
+                    <input type="checkbox" id="toggleLayer4" checked>
+                    <span><strong>Capa 4:</strong> Audio WebAPI</span>
+                </label>
+                <label class="toggle-item">
+                    <input type="checkbox" id="toggleLayer5" checked>
+                    <span><strong>Capa 5:</strong> Partículas &amp; HUD Lerp</span>
+                </label>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
